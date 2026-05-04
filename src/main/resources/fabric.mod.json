@@ -3,14 +3,14 @@
   "id": "nifty",
   "version": "${version}",
   "name": "Nifty",
-  "description": "Heh, that's pretty nifty!",
+  "description": "Heh, that's pretty nifty! Get it? Like... the mod name?",
   "authors": [
     "Chemthunder",
     "MT-PEAK!"
   ],
   "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
+    "homepage": "https://github.com/MT-PEAK",
+    "sources": "https://github.com/MT-PEAK/nifty"
   },
   "license": "CC0-1.0",
   "icon": "assets/nifty/icon.png",
