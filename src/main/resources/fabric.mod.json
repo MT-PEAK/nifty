@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "nifty",
+  "version": "${version}",
+  "name": "Nifty",
+  "description": "Heh, that's pretty nifty!",
+  "authors": [
+    "Chemthunder",
+    "MT-PEAK!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/nifty/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.peak.nifty.impl.Nifty"
+    ],
+    "fabric-datagen": [
+      "com.peak.nifty.data.NiftyDataGen"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
